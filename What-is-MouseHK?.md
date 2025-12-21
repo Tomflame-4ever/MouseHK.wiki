@@ -1,4 +1,4 @@
-**MouseHK** is an **AutoHotkey V2** script created to give you complete control over all the functions that a mouse can perform from the keyboard, allowing everyone to use their computer comfortably from their own keyboard.
+**MouseHK** is an [**AutoHotkey V2**](https://www.autohotkey.com/) script created to give you complete control over all the functions that a mouse can perform from the keyboard, allowing everyone to use their computer comfortably from their own keyboard.
 
 No knowledge of AutoHotkey or programming is necessary to use the script with its default settings. However, some text editing is required to customize the behavior, functions, and keys used by the script. This wiki will guide users in a simple way so that they can easily edit and use the script in the way that suits them best.
 
