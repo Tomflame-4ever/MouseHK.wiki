@@ -1,9 +1,9 @@
 MouseHK was created using an application called **AutoHotkey**, which allows you to create and use scripts such as **MouseHK**. Depending on the installation method you use, you may or may not need to install this application.
 
-# **Method 1:** Executable
+### **Method 1:** Executable
 
 You can install the executable version of the script by downloading the `MouseHK.zip` file from the repository. After that, you will need to locate the .zip file in the folder where you want MouseHK and its configuration folder to be located. Then, you will need to unzip the .zip file in the same destination using tools such as **WinRAR**, **7-Zip**, or the extraction tool integrated into **Windows File Explorer**. After extraction, you will have two new files in the folder: `MouseHK.exe` and the `MouseHK-Config` folder. To run the script and use the basic functions of MouseHK, run the `MouseHK.exe` file.
 
-# **Method 2:** Editable AutoHotkey V2 file
+### **Method 2:** Editable AutoHotkey V2 file
 
 This method is recommended for people who understand programming and want to modify or understand how the script works, as it will allow you to access the script's own code. However, to use this version of the script, you will need to have [**AutoHotkey V2.0**](https://www.autohotkey.com/) installed on your device. After that, you will need to download the file called `MouseHK-AHK.zip` located on the `Editable-Version` folder on the repository, unzip it into the folder of your choice, and run the `MouseHK.ahk` file. This will run the script in the same way as the executable version, but you will have the option to open the script with a text editor or an *IDE* to review and edit the script code.
