@@ -8,7 +8,7 @@ If you'd like to contribute to the repository or have questions about the projec
 
 **Searching the Wiki**
 
-Use the *Pages* section to explore documentation on specific topics.
+Use the *Pages* section on the left of the page to explore documentation on specific topics.
 
 ---
 
