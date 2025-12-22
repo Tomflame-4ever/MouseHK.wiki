@@ -26,7 +26,7 @@ All values related to cursor movement behavior use numerical values compatible w
 
 ### BaseSpeed:
 
-The initial speed of the cursor movement before accelerating.
+>The initial speed of the cursor movement before accelerating.
 
 Default value: 2
 
