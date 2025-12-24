@@ -18,8 +18,6 @@ Key4=Value4
 
 In the case of MouseHK, if it does not detect that the .ini file is in the MouseHK-Config folder in the same path as the script, it will work with the default values with which it is configured from the start of the installation.
 
-
-
 ## Movement
 
 All values related to cursor movement behavior use numerical values compatible with decimals using periods.
@@ -47,8 +45,6 @@ All values related to cursor movement behavior use numerical values compatible w
 >Constant cursor speed while holding down the Scroll Modifier
 >
 >Default value: `4`
-
-
 
 ## Scroll
  
@@ -89,33 +85,62 @@ All values related to key assignments for controlling MouseHK functions when the
 >Key assigned for moving right the cursor when script is active, also used for scrolling right when scroll modifier is held.
 >
 >Default value: `D | ; | Ñ`
->
 
 ### Mouse Clicks
 
-- #### LeftClick
-
-- #### RightClick
-
-- #### MiddleClick
+>- #### LeftClick
+>
+>Key assigned for executing a normal click on cursor's position, can be held using clickholder modifier.
+>
+>Default value: `E | I`
+>
+>- #### RightClick
+>
+>Key assigned for executing a secondary click on cursor's position, can be held using clickholder modifier.
+>
+>Default value: `Q | P`
+>
+>- #### MiddleClick
+>
+>Key assigned for executing a middle click on cursor's position, can be held using clickholder modifier.
+>
+>Default value: `F | J`
 
 ### Extra Buttons
 
-- #### Button4
-
-- #### Button5
-
-
+>- #### Button4
+>
+>Key assigned for executing the function of the lateral mouse button "4", normally making you go back to the previous page on browser, it will execute the function to go up to the top of the current page (Home button) when scroll modifier is held.
+>
+>Default value: none
+>
+>- #### Button5
+>
+>Key assigned for executing the function of the lateral mouse button "5", normally making you return to the next page on browser, it will execute the function to go down to the end of the current page (End button) when scroll modifier is held.
+>
+>Default value: none
 
 ## BehaviorModifiers
 
+All values related to special keys you can hold to change the functionality of the main controls. Use key assignment values. You can assign multiple values to a single function separating them with spaces and a pipe character.
+
 ### PrecisionMode
+
+>Modifier cabable of temporarily disabling the acceleration on the cursor movement and have a different speed than the initial speed of the normal movement when is held. interacts with functions Up, Down, Left and Right.
+>
+>Default value: `Shift`
 
 ### ScrollMode
 
+>Modifier capable of temporarily changing the movement keys function from moving the cursor to controlling the vertical and horizontal scroll of the section the cursor is hovering in when is held. interacts with functions Up, Down, Left and Right.
+>
+>Default value: `Space`
+
 ### ClickHolder
 
-
+>Modifier capable of temporarily changing the behavior of the clik keys to be toggleable, press modifier + click to activate, then press the same click or the modifier + click again to release. interacts with functions LeftClick, RightClick and MiddleClick.
+>
+>Default value: `Shift`
 
 ## Options
 
