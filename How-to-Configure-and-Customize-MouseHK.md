@@ -27,26 +27,26 @@ All values related to cursor movement behavior use numerical values compatible w
 ### BaseSpeed:
 
 >The initial speed of the cursor movement before accelerating.
-
-Default value: 2
+>
+>Default value: `2`
 
 ### MaxSpeed:
 
-The maximum speed the cursor can reach after accelerating.
-
-Default value: 35
+>The maximum speed the cursor can reach after accelerating.
+>
+>Default value: `35`
 
 ### Acceleration:
 
-Acceleration factor of the cursor from base speed to maximum speed. A higher value means faster acceleration.
-
-Default value: 1.5
+>Acceleration factor of the cursor from base speed to maximum speed. A higher value means faster acceleration.
+>
+>Default value: `1.5`
 
 ### PrecisionSpeed:
 
-Constant cursor speed while holding down the Scroll Modifier
-
-Default value: 4
+>Constant cursor speed while holding down the Scroll Modifier
+>
+>Default value: `4`
 
 
 
@@ -56,23 +56,40 @@ All values related to the behavior of the scroll that is activated when using th
 
 ### ScrollDelay
 
-Delay of the vertical and horizontal scroll function to advance. Lower values mean faster scrolling.
-
-
+>Delay of the vertical and horizontal scroll function to advance. Lower values mean faster scrolling.
+>
+>Default value: `6`
 
 ## Controls
 
-All values related to key assignments for controlling MouseHK functions when the script is active. Use individual key assignment values; they can overlap.
+All values related to key assignments for controlling MouseHK functions when the script is active. Use key assignment values. You can assign multiple values to a single function separating them with spaces and a pipe character.
 
 ### Cursor Movement
 
-- #### Up
-
-- #### Down
-
-- #### Left
-
-- #### Right
+>- #### Up
+>
+>Key assigned for moving up the cursor when script is active, also used for scrolling up when scroll modifier is held.
+>
+>Default value: `W | O`
+>
+>- #### Down
+>
+>Key assigned for moving down the cursor when script is active, also used for scrolling down when scroll modifier is held.
+>
+>Default value: `S | L`
+>
+>- #### Left
+>
+>Key assigned for moving left the cursor when script is active, also used for scrolling left when scroll modifier is held.
+>
+>Default value: `A | K`
+>
+>- #### Right
+>
+>Key assigned for moving right the cursor when script is active, also used for scrolling right when scroll modifier is held.
+>
+>Default value: `D | ; | Ñ`
+>
 
 ### Mouse Clicks
 
